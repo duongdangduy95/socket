@@ -1,0 +1,12 @@
+{
+  "name": "socket-server",
+  "version": "1.0.0",
+  "description": "Simple Socket.IO server",
+  "main": "socket-server.js",
+  "scripts": {
+    "start": "node socket-server.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.7.5"
+  }
+}
